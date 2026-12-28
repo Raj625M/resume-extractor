@@ -16,7 +16,7 @@ def years_match(g,w):
         return True
     if g is None or w is None:
         return False
-    return abs(g,w) <= 0.5
+    return abs(g-w) <= 0.5
 
 def skills_matched(g,w):
     g = set(s.lower() for s in g)
@@ -31,7 +31,7 @@ def compare(g, w):
     result = {}
     result["name"] = g["name"] == w["name"]
     result["email"] = g["email"] == w["email"]
-    result["years_experience"] = g["years_experience"] == w["years_experience"]
+    result["years_experience"] = years_match(g["years_experience"], w["years_experience"])
     result["skills"] = skills_matched(g["skills"], w["skills"])
     return result
 
@@ -39,5 +39,5 @@ if __name__ == "__main__":
     ans = load_ans()
     for key, person in ans.items():
         print(key, person["name"], person["years_experience"])
-    fake = {"name": "Arjun Mehta", "email": "wrong@example.com", "years_experience": 0.0, "skills" : ["Python", "SQL", "Git", "Excel"]}
+    fake = {"name": "Arjun Mehta", "email": "wrong@example.com", "years_experience": 0.5, "skills" : ["Python", "SQL", "Git", "Excel"]}
     print(compare(fake, ans["resume_02"]))

@@ -1,6 +1,7 @@
 # resume-extractor
 Extracts name, email, experience and skills from plain-text resumes, with an evaluation.
-Labelling rules: 
+# Labelling rules: 
+
 1. Internships will count as Experience because, Interns do real work at a real company and learn the job, so that time counts.
 2. Overlapping Jobs will only count once, any gig that's being done along side the regular job(fulltime/intern) will count only once, but doing a gig alone will count separately, only the overlapping ones are counted once because, doing two jobs in the same month is still one month, if we are to count that as an experience then the overall experience will inflate.
 3. Both start and end months count, Mar 2025 - Jan 2026 will be 11 months of experience 

@@ -1,0 +1,13 @@
+Priya Sharma
+priya.sharma@example.com | +91 98765 43210
+Bengaluru, India
+
+EXPERIENCE
+Data Analyst, Flipkart
+Jan 2020 - Mar 2022
+
+Software Engineer, Infosys
+Apr 2022 - Present
+
+SKILLS
+Python, SQL, Pandas, Excel, Tableau

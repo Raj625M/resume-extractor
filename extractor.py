@@ -64,7 +64,21 @@ def find_year_ranges(text):
     year_pattern = r"(" + date + r")\s*(?:-|to)\s*(" + date + r"|present)"
     return re.findall(year_pattern, text, re.IGNORECASE)
 
+def extract_years(text):
+    years_range = find_year_ranges(text)
+    months = set()
+    for start, end in years_range:
+        start_year, start_month = parse_month(start)
+        end_year, end_month = parse_month(end)
+        first = start_year * 12 + start_month
+        last = end_year *12 + end_month
+        for m in range(first, last + 1):
+            months.add(m)
+    return round(len(months) / 12,1)
+
+
+
 if __name__ == "__main__" :
-    with open("data/resume/resume_05.txt") as f:
+    with open("data/resume/resume_03.txt") as f:
         text = f.read()
-print(find_year_ranges(text))
+print(extract_years(text))

@@ -21,7 +21,8 @@ def extract_name(text):
             return line
     return None
 
-Short_names = {"JS" : "JavaScript"}
+Short_names = {
+    "JS": "JavaScript","TS": "TypeScript","ReactJS": "React","NodeJS": "Node.js","Postgres": "PostgreSQL","K8s": "Kubernetes","sklearn": "Scikit-learn"}
 
 
 Set_skills = [ "Python", "SQL", "Pandas", "Excel", "Tableau",

@@ -31,11 +31,11 @@ Set_skills = [ "Python", "SQL", "Pandas", "Excel", "Tableau",
     "Oracle", "PL/SQL", "SQL Server", "Shell Scripting",
     "NumPy", "Matplotlib", "Node.js", "Express", "MongoDB",
     "PyTorch", "Hugging Face Transformers", "spaCy", "LaTeX",
-    "Spark", "dbt", "Financial Modelling", "VBA", "Tally"]
+    "Spark", "dbt", "Financial Modelling", "VBA", "Tally", "R", "Go", "C++", "C#"]
 def extract_skills(text):
     skills_found = []
     for skills in Set_skills:
-        pattern = r"(?<!\w)" + re.escape(skills) + r"(?!\w)"
+        pattern = r"s?(?<!\w)" + re.escape(skills) + r"s?(?!\w)"
         if re.search(pattern, text, re.IGNORECASE):
             skills_found.append(skills)
     return skills_found

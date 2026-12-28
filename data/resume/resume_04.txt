@@ -1,0 +1,25 @@
+CURRICULUM VITAE
+
+Personal Details
+Name: Farhan Qureshi
+Date of Birth: 14 March 1994
+Phone: +91 90000 10004
+Email: farhan.q@example.com
+Address: Lucknow, Uttar Pradesh
+
+Employment History
+
+Company: Greenleaf Logistics
+Designation: Operations Executive
+Period: March 2017 to August 2020
+
+Company: Northgate Retail
+Designation: Operations Manager
+Period: September 2020 to February 2024
+
+Technical Skills
+Excel, SAP, Power BI, SQL
+
+Declaration
+I hereby declare that the above information is true to the best of my knowledge.
+Farhan Qureshi

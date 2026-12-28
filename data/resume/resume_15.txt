@@ -1,0 +1,14 @@
+harpreet kaur | harpreet.kaur@example.com | 9000010015 | chandigarh
+
+hi, i'm a data analyst who moved over from customer support.
+
+data analyst @ kiteline telecom, feb'22 till date
+dashboards in tableau, lots of sql, some python for cleaning files
+
+customer support associate @ kiteline telecom, sept'19 to jan'22
+handled 60+ tickets a day, tracked them in excel
+
+b.com, panjab region college, 2019
+
+tools i use every day - tableau, sql, excel, python (basic)
+currently learning - spark, dbt

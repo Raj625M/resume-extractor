@@ -1,0 +1,22 @@
+Rohit Deshpande
+rohit.deshpande@example.com
+Nagpur, Maharashtra | +91 90000 10012
+
+SUMMARY
+Full stack developer with 8+ years of experience building products for
+e-commerce and education companies. Worked with a client that has been in
+business for 25 years.
+
+EXPERIENCE
+
+Full Stack Developer, Brightcart
+Mar 2018 - Feb 2021
+
+Lead Developer, Learnwell
+Mar 2021 - Aug 2024
+
+SKILLS
+Node.js, Express, React, MongoDB, AWS, Git
+
+EDUCATION
+B.Tech Computer Science, 2017

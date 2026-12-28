@@ -1,0 +1,21 @@
+Sneha Reddy
+Hyderabad, India
+College: 21cs045@westfield.example.edu
+Personal: sneha.reddy@example.com
+Mobile: +91 90000 10005
+
+PROFILE
+Junior data engineer who enjoys building reliable pipelines.
+
+EXPERIENCE
+Junior Data Engineer | Cloudmere Technologies | Jul 2025 - Present
+- Maintain daily batch pipelines in Airflow
+- Write data quality checks in Python
+
+EDUCATION
+B.Tech, Computer Science, 2021 - 2025
+
+SKILLS
+Languages: Python, SQL
+Tools: Airflow, Docker, Git
+Cloud: AWS

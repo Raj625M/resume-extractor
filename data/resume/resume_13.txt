@@ -1,0 +1,20 @@
+Meera Joshi
+meera.joshi+jobs@example.co.in
+Indore, India
++91 90000 10013
+
+Experience
+
+Software Engineer at Pixelforge
+November 2022 - Present
+Working on the web app and its backend services.
+
+Associate Engineer at Codewell
+July 2020 - October 2022
+Maintained internal tools.
+
+Skills
+JS, TS, ReactJS, NodeJS, Postgres, K8s, sklearn, C++, C#, R, Go
+
+Education
+B.Tech, 2020

@@ -1,13 +1,21 @@
-Priya Sharma
-priya.sharma@example.com | +91 98765 43210
-Bengaluru, India
+Arjun Mehta
+arjun.mehta@example.com | +91 90000 10002
+Pune, Maharashtra
 
-EXPERIENCE
-Data Analyst, Flipkart
-Jan 2020 - Mar 2022
+OBJECTIVE
+Final-year graduate looking for a first role in data analytics.
 
-Software Engineer, Infosys
-Apr 2022 - Present
+EDUCATION
+B.Tech in Computer Science, Westfield Institute of Technology
+2022 - 2026
+CGPA: 7.8
+
+PROJECTS
+Movie Recommender
+Built a recommender using Python and Scikit-learn on a public ratings dataset.
+
+Sales Dashboard
+Designed a Power BI dashboard to track monthly sales by region.
 
 SKILLS
-Python, SQL, Pandas, Excel, Tableau
+Python, SQL, Scikit-learn, Power BI, Git

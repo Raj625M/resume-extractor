@@ -1,0 +1,26 @@
+Dr. S. K. Venkatesh, Ph.D.
+Research Scientist, Natural Language Processing
+Bengaluru | sk.venkatesh@example.org | +91 90000 10014
+
+RESEARCH EXPERIENCE
+
+Research Scientist, Deccan Language Lab
+September 2019 - Present
+
+Postdoctoral Researcher, Eastmoor University
+August 2017 - August 2019
+
+EDUCATION
+Ph.D. Computational Linguistics, 2012 - 2017
+M.Tech Computer Science, 2010 - 2012
+
+SELECTED PUBLICATIONS
+Venkatesh, S. K. and Rao, P. (2021). Low-resource speech tagging.
+Venkatesh, S. K. (2018). Notes on parsing Kannada.
+
+SKILLS
+Python, PyTorch, Hugging Face Transformers, spaCy, LaTeX
+
+REFERENCES
+Prof. Padma Rao, padma.rao@example.edu
+Dr. Alan Fisher, alan.fisher@example.edu

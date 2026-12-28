@@ -1,0 +1,20 @@
+Neha Kulkarni
+neha.kulkarni@example.com
++91 90000 10003 | Mumbai
+
+WORK EXPERIENCE
+
+Backend Developer, Bluepeak Systems
+Jan 2019 - Dec 2022
+- Built REST APIs for the billing platform
+- Reduced report generation time by 40%
+
+Freelance Web Developer
+Jun 2021 - Jun 2023
+- Delivered websites for six small businesses
+
+SKILLS
+Java, Spring Boot, MySQL, HTML, CSS, JavaScript
+
+EDUCATION
+B.E. Information Technology, 2018

@@ -1,0 +1,21 @@
+Pooja Banerjee
+Kolkata, West Bengal
+Phone: +91 90000 10009
+LinkedIn: linkedin.com/in/example-pooja-banerjee
+Twitter: @pooja_writes_code
+
+SUMMARY
+Frontend developer focused on accessible, fast web pages.
+
+EXPERIENCE
+Frontend Developer, Papertrail Studio
+Oct 2020 - Mar 2023
+
+UI Developer, Marigold Media
+Apr 2023 - Nov 2025
+
+SKILLS
+HTML, CSS, JavaScript, TypeScript, React, Figma
+
+EDUCATION
+BCA, 2020

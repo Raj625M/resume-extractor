@@ -1,0 +1,22 @@
+Daniel D'Souza
+daniel.dsouza@example.com | Goa, India | +91 90000 10006
+
+ABOUT ME
+I am a machine learning engineer who likes simple models and clean data.
+
+EXPERIENCE
+
+Machine Learning Engineer, Tidewater Analytics
+August 2021 - October 2025
+I trained demand forecasting models in Python using XGBoost and served them
+through FastAPI. Most of the raw data lived in PostgreSQL, so I wrote a lot
+of SQL as well. I packaged every service with Docker and moved the team's
+experiments to MLflow.
+
+Data Analyst, Harbour Foods
+May 2019 - July 2021
+I prepared weekly reports in Excel and later rebuilt them in Tableau. I also
+sat next to the Java team, though I never worked in Java myself.
+
+EDUCATION
+B.Sc. Statistics, 2019

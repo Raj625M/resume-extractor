@@ -1,0 +1,16 @@
+Imran Sheikh
+imran.sheikh@example.com
+Ahmedabad | +91 90000 10010
+
+CAREER HISTORY
+
+2010 - 2014   Database Administrator, Crestline Bank
+2014 - 2017   Senior Database Administrator, Crestline Bank
+2017 - 2019   Career break to care for a family member
+2019 - 2023   Database Architect, Fernhill Insurance
+
+SKILLS
+Oracle; PL/SQL; SQL Server; Linux; Shell Scripting
+
+EDUCATION
+2006 - 2010   B.E. Computer Engineering

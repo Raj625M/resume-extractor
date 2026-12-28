@@ -1,0 +1,22 @@
+Kavya Nair
+Email: kavya_nair92@example.com
+Phone: +91-90000-10007
+Kochi, Kerala
+
+EMPLOYMENT
+
+06/2018 - 11/2021    QA Engineer, Lanternsoft
+                     Manual and automated testing of a payments app
+
+12/2021 - 09/2024    Senior QA Engineer, Orbitline
+                     Led a team of four testers
+
+CORE SKILLS
+* Selenium
+* Java
+* TestNG
+* Postman
+* Jira
+
+EDUCATION
+05/2018              B.Tech, Electronics and Communication

@@ -1,0 +1,27 @@
+Ananya Iyer
+ananya.iyer@example.com | +91 90000 10011 | Chennai
+
+EXPERIENCE
+
+Data Scientist
+Quillon Health, Chennai
+Aug 2024 - Present
+- Built a patient no-show model with Scikit-learn
+- Present results to clinic managers every month
+
+Data Science Intern
+Quillon Health, Chennai
+Jan 2024 - Jun 2024
+- Cleaned appointment data with Pandas
+
+Marketing Intern
+Saffron Events
+May 2022 - Jul 2022
+- Managed social media posts
+
+SKILLS
+Python, Pandas, NumPy, Scikit-learn, SQL, Matplotlib
+
+EDUCATION
+M.Sc. Data Science, 2022 - 2024
+B.Sc. Mathematics, 2019 - 2022

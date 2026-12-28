@@ -59,15 +59,12 @@ def parse_month(date):
 def count_months(start_year , start_month, end_year ,end_month):
     return (end_year - start_year ) * 12 + (end_month - start_month) + 1
 
+def find_year_ranges(text):
+    date = r"[a-z]+ \d{4}"
+    year_pattern = r"(" + date + r")\s*(?:-|to)\s*(" + date + r"|present)"
+    return re.findall(year_pattern, text, re.IGNORECASE)
 
 if __name__ == "__main__" :
-    with open("data/resume/resume_13.txt") as f:
+    with open("data/resume/resume_05.txt") as f:
         text = f.read()
-print(count_months(2017, 3, 2020, 8))   # 42
-print(count_months(2020, 9, 2024, 2))   # 42
-print(count_months(2021, 6, 2023, 6))   # 25
-print(parse_month("jan 2025"))
-print(parse_month("Jan 2019"))      # (2019, 1)
-print(parse_month("August 2020"))   # (2020, 8)
-print(parse_month("FEB 2016"))      # (2016, 2)
-print(parse_month("Present"))       # (2026, 12)
+print(find_year_ranges(text))

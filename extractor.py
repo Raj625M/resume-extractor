@@ -48,8 +48,26 @@ def extract_skills(text):
             skills_found.append(full)
     return skills_found
 
+Months = {"jan" : 1, "feb" : 2, "mar" : 3, "apr" : 4, "may" : 5, "jun" : 6, "jul" : 7, "aug" : 8, "sep" : 9, "oct" : 10, "nov" : 11, "dec" : 12}
+def parse_month(date):
+    date = date.strip().lower()
+    if date == "present":
+        return (2026,12)
+    word, number = date.split()
+    return (int(number), Months[word[:3]])
+
+def count_months(start_year , start_month, end_year ,end_month):
+    return (end_year - start_year ) * 12 + (end_month - start_month) + 1
+
 
 if __name__ == "__main__" :
     with open("data/resume/resume_13.txt") as f:
         text = f.read()
-    print(extract_skills(text))
+print(count_months(2017, 3, 2020, 8))   # 42
+print(count_months(2020, 9, 2024, 2))   # 42
+print(count_months(2021, 6, 2023, 6))   # 25
+print(parse_month("jan 2025"))
+print(parse_month("Jan 2019"))      # (2019, 1)
+print(parse_month("August 2020"))   # (2020, 8)
+print(parse_month("FEB 2016"))      # (2016, 2)
+print(parse_month("Present"))       # (2026, 12)

@@ -1,0 +1,6 @@
+{
+  "name": "Neha Kulkarni",
+  "email": "neha.kulkarni@example.com",
+  "years_experience": 4.5,
+  "skills": ["Java", "Spring Boot", "MySQL", "HTML", "CSS", "JavaScript","REST API"]
+}

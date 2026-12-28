@@ -35,7 +35,8 @@ Set_skills = [ "Python", "SQL", "Pandas", "Excel", "Tableau",
 def extract_skills(text):
     skills_found = []
     for skills in Set_skills:
-        if skills.lower() in text.lower():
+        pattern = r"(?<!\w)" + re.escape(skills) + r"(?!\w)"
+        if re.search(pattern, text, re.IGNORECASE):
             skills_found.append(skills)
     return skills_found
 

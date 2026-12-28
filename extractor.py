@@ -21,6 +21,9 @@ def extract_name(text):
             return line
     return None
 
+Short_names = {"JS" : "JavaScript"}
+
+
 Set_skills = [ "Python", "SQL", "Pandas", "Excel", "Tableau",
     "Scikit-learn", "Power BI", "Git", "Java", "Spring Boot",
     "MySQL", "HTML", "CSS", "JavaScript", "REST API",
@@ -35,12 +38,17 @@ Set_skills = [ "Python", "SQL", "Pandas", "Excel", "Tableau",
 def extract_skills(text):
     skills_found = []
     for skills in Set_skills:
-        pattern = r"s?(?<!\w)" + re.escape(skills) + r"s?(?!\w)"
-        if re.search(pattern, text, re.IGNORECASE):
+        skills_pattern = r"s?(?<!\w)" + re.escape(skills) + r"s?(?!\w)"
+        if re.search(skills_pattern, text, re.IGNORECASE):
             skills_found.append(skills)
+    for shrot, full in Short_names.items():
+        short_pattern = r"(?<!\w)" + re.escape(shrot) + r"(?!\w)"
+        if re.search(short_pattern,text, re.IGNORECASE) and full not in skills_found:
+            skills_found.append(full)
     return skills_found
 
+
 if __name__ == "__main__" :
-    with open("data/resume/resume_03.txt") as f:
+    with open("data/resume/resume_13.txt") as f:
         text = f.read()
     print(extract_skills(text))

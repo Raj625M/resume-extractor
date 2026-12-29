@@ -1,5 +1,6 @@
 import json
 from pathlib import Path
+from extractor import extract
 
 Answers_dir = Path("data/answers")
 
@@ -38,6 +39,8 @@ def compare(g, w):
 if __name__ == "__main__":
     ans = load_ans()
     for key, person in ans.items():
-        print(key, person["name"], person["years_experience"])
-    fake = {"name": "Arjun Mehta", "email": "wrong@example.com", "years_experience": 0.0, "skills" : ["Python", "SQL", "Git", "Excel"]}
-    print(compare(fake, ans["resume_02"]))
+        with open(f"data/resume/{key}.txt") as f:
+            resume = f.read()
+        got = extract(resume)
+        print(key, compare(got, person))
+

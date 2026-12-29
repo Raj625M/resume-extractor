@@ -38,9 +38,20 @@ def compare(g, w):
 
 if __name__ == "__main__":
     ans = load_ans()
+    total = {"name" : 0, "email" : 0, "years_experience" : 0}
+    skill_total = {"found" : 0, "missed" : 0, "extra" : 0}
     for key, person in ans.items():
         with open(f"data/resume/{key}.txt") as f:
             resume = f.read()
         got = extract(resume)
-        print(key, compare(got, person))
+        result = compare(got, person)
+        print(key, result)
+        for field in total:
+            total[field] += result[field]
+        for part in skill_total:
+            skill_total[part] += result["skills"][part]
+    for field in total:
+        print(field, total[field], "out of", len(ans))
+    print(skill_total)
+    
 

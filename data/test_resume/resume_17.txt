@@ -1,0 +1,24 @@
+Tanvi Shah
+tanvi.shah@example.com | +91 90000 10017
+Vadodara, Gujarat
+
+OBJECTIVE
+Java developer looking for a backend role in a product company.
+
+WORK EXPERIENCE
+
+Java Developer, Copperfield Software
+Aug 2023 - Present
+- Build and maintain REST APIs for an inventory product
+- Cut the nightly stock sync from 50 minutes to 20
+
+Software Trainee, Copperfield Software
+Feb 2023 - Jul 2023
+- Fixed bugs and wrote unit tests
+
+SKILLS
+Java, Spring Boot, Hibernate, MySQL, JUnit, Git
+
+EDUCATION
+B.E. Computer Engineering, 2022
+CGPA: 8.1

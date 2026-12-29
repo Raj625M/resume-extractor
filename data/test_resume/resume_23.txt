@@ -1,0 +1,15 @@
+gurpreet singh | gurpreet.singh@example.com | 9000010023 | ludhiana
+
+hey, i'm a python developer who started out in tech support.
+
+python developer @ mintleaf software, mar'23 till date
+apis in django and fastapi, background jobs in celery, some docker
+
+technical support engineer @ mintleaf software, aug'20 to feb'23
+solved 40+ customer issues a week, wrote small python scripts to speed it up
+
+bca, sutlej valley college, 2020
+
+tools i use every day - python, django, fastapi, postgresql, git
+used a little - docker, redis
+currently learning - go, kubernetes

@@ -1,0 +1,24 @@
+Raghav Krishnan
+Coimbatore, Tamil Nadu
+raghav.krishnan@example.com | +91 90000 10024
+
+EDUCATION
+M.Tech, Software Engineering, July 2012 - May 2014
+B.E., Computer Science, August 2008 - May 2012
+
+EXPERIENCE
+
+Bluewren Technologies (June 2014 - October 2025)
+
+    Engineering Manager, January 2021 - October 2025
+    Senior Software Engineer, April 2017 - December 2020
+    Software Engineer, June 2014 - March 2017
+
+VOLUNTEERING
+Coding Mentor, Open Door Learning Centre, March 2018 - December 2023
+
+SKILLS
+Java, Go, Kafka, PostgreSQL, AWS, System Design, Hiring
+
+LANGUAGES
+Tamil, English, Malayalam

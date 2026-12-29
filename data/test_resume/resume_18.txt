@@ -1,0 +1,28 @@
+Aditya Menon
+Thrissur, Kerala
+College: cs22b031@eastvale.example.edu
+Personal: aditya.menon@example.com
+Mobile: +91 90000 10018
+
+OBJECTIVE
+Recent graduate looking for a first role as an Android developer.
+
+EDUCATION
+B.Tech in Computer Science, Eastvale College of Engineering
+2022 - 2026
+CGPA: 8.3
+
+INTERNSHIP
+Android Intern, Juniper Apps
+May 2025 - Jul 2025
+- Added offline mode to a notes app
+
+PROJECTS
+Bus Tracker
+Built a Kotlin app that shows live college bus locations on a map.
+
+Expense Splitter
+Made a small app for sharing bills, with data stored in Firebase.
+
+SKILLS
+Kotlin, Java, Android Studio, Firebase, SQLite, Git

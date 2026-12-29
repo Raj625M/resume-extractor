@@ -1,0 +1,25 @@
+Ishita Sengupta
+Bhubaneswar, Odisha
+Phone: +91 90000 10026
+GitHub: github.com/example-ishita-sengupta
+LinkedIn: linkedin.com/in/example-ishita-sengupta
+
+SUMMARY
+Full stack developer with 5+ years of experience in health and education
+products. Worked with a hospital group that has been open for 40 years.
+
+EXPERIENCE
+
+Full Stack Developer at Larkspur Health
+January 2021 - April 2024
+
+Freelance Developer
+September 2023 - Present
+Built web apps for four small clinics.
+
+SKILLS
+JS, TS, ReactJS, NextJS, NodeJS, Mongo, Postgres, GCP, CI/CD
+
+EDUCATION
+MCA, 2020
+BCA, 2018

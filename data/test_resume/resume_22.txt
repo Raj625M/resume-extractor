@@ -1,0 +1,20 @@
+Sunita Pillai
+sunita.pillai@example.com
+Thiruvananthapuram | +91 90000 10022
+
+CAREER HISTORY
+
+2011 - 2015   Network Engineer, Palmgrove Telecom
+2015 - 2018   Senior Network Engineer, Palmgrove Telecom
+2018 - 2020   Career break for full-time parenting
+2020 - 2022   Security Analyst, Redwood Bank
+2022 - 2025   Senior Security Analyst, Redwood Bank
+
+SKILLS
+Splunk; Wireshark; Nessus; Firewalls; Linux; Python
+
+CERTIFICATIONS
+CompTIA Security+ (2020); CEH (2021)
+
+EDUCATION
+2007 - 2011   B.Tech Electronics and Communication

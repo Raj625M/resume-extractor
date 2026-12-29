@@ -1,0 +1,25 @@
+Nikhil Agarwal
+Email: nikhil_agarwal94@example.com
+Phone: +91-90000-10021
+Noida, Uttar Pradesh
+
+EMPLOYMENT
+
+07/2016 - 02/2020    Software Developer, Stonebridge Infotech
+                     Web forms and reports for a school management system
+
+03/2020 - 12/2023    Senior Software Developer, Clearwater Insurance Tech
+                     Claims module in ASP.NET Core and Angular
+
+01/2024 - Present    Technical Lead, Clearwater Insurance Tech
+                     Lead a team of six developers
+
+CORE SKILLS
+* C#
+* ASP.NET Core
+* Angular
+* SQL Server
+* Azure DevOps
+
+EDUCATION
+06/2016              B.Tech, Information Technology

@@ -1,0 +1,6 @@
+{
+  "name": "Nikhil Agarwal",
+  "email": "nikhil_agarwal94@example.com",
+  "years_experience": 10.5,
+  "skills": ["C#", "ASP.NET Core", "Angular", "SQL Server", "Azure DevOps"]
+}

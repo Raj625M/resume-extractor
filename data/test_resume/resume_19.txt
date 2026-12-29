@@ -1,0 +1,22 @@
+Ritika Chawla
+ritika.chawla@example.com | New Delhi, India | +91 90000 10019
+
+ABOUT ME
+I am a test automation engineer who likes short test suites that people trust.
+
+EXPERIENCE
+
+Automation Engineer, Fernway Travel
+April 2022 - September 2026
+I moved the booking site's regression tests from Selenium to Playwright and
+wrote the new ones in TypeScript. I ran them in GitHub Actions on every pull
+request. I also tested the APIs with Postman and checked data in PostgreSQL.
+
+Test Engineer, Oakline Solutions
+July 2019 - March 2022
+I tested a hotel management product by hand and later automated the login and
+payment flows with Selenium and Java. The backend was in Python, which I could
+read but never wrote.
+
+EDUCATION
+B.Sc. Computer Science, 2019

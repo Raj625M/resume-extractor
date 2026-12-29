@@ -1,0 +1,28 @@
+CURRICULUM VITAE
+
+Personal Details
+Name: Irfan Ansari
+Date of Birth: 22 August 1992
+Phone: +91 90000 10025
+Email: irfan.ansari@example.com
+Address: Bhopal, Madhya Pradesh
+
+Employment History
+
+Company: Lakeside Consulting
+Designation: SAP ABAP Developer
+Period: October 2015 to May 2019
+
+Company: Verdant Manufacturing Systems
+Designation: SAP Technical Consultant
+Period: June 2019 to July 2025
+
+Technical Skills
+SAP ABAP, SAP HANA, SAP Fiori, OData, SQL
+
+Educational Qualification
+B.E. Computer Science, 2014
+
+Declaration
+I hereby declare that the above information is true to the best of my knowledge.
+Irfan Ansari

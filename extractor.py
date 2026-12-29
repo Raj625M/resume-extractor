@@ -1,4 +1,5 @@
 import re
+import json
 
 def extract_email(text):
     emails = re.findall(r"[\w.+-]+@[\w-]+\.[\w.]+", text)
@@ -76,9 +77,15 @@ def extract_years(text):
             months.add(m)
     return round(len(months) / 12,1)
 
-
+def extract(text):
+    return{
+        "name" : extract_name(text),
+        "email" : extract_email(text),
+        "years_experience" : extract_years(text),
+        "skills" : extract_skills(text)
+    }
 
 if __name__ == "__main__" :
     with open("data/resume/resume_03.txt") as f:
         text = f.read()
-    print(extract_years(text))
+    print(json.dumps(extract(text), indent=2))

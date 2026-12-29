@@ -40,18 +40,20 @@ if __name__ == "__main__":
     ans = load_ans()
     total = {"name" : 0, "email" : 0, "years_experience" : 0}
     skill_total = {"found" : 0, "missed" : 0, "extra" : 0}
-    for key, person in ans.items():
-        with open(f"data/resume/{key}.txt") as f:
+    for file_name, answer in ans.items():
+        with open(f"data/resume/{file_name}.txt") as f:
             resume = f.read()
         got = extract(resume)
-        result = compare(got, person)
-        print(key, result)
+        result = compare(got, answer)
+        print(file_name, result)
         for field in total:
             total[field] += result[field]
         for part in skill_total:
             skill_total[part] += result["skills"][part]
     for field in total:
         print(field, total[field], "out of", len(ans))
-    print(skill_total)
-    
-
+    found = skill_total["found"]
+    recall = found / (found + skill_total["missed"])
+    precision = found / (found + skill_total["extra"])
+    print("skills recall", round(recall,2))
+    print("skills precision", round(precision,2))

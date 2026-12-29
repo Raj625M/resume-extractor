@@ -1,6 +1,6 @@
 {
   "name": "Ishita Sengupta",
   "email": null,
-  "years_experience": 6.6,
-  "skills": ["JS", "TS", "ReactJS", "NextJS", "NodeJS","Mongo","Postgres","GCP","CI/CD"]
+  "years_experience": 6.0,
+  "skills": ["JavaScript", "TypeScript", "React", "Next.js", "Node.js","Mongo","Postgres","GCP","CI/CD"]
 }

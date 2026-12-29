@@ -2,5 +2,5 @@
   "name": "Ritika Chawla",
   "email": "ritika.chawla@example.com",
   "years_experience": 7.2,
-  "skills": ["Selenium", "Playwright", "TypeScript", "GitHub", "PostgreSQL","Postman", "Java","Python"]
+  "skills": ["Selenium", "Playwright", "TypeScript", "GitHub Actions", "PostgreSQL","Postman", "Java"]
 }

@@ -27,11 +27,18 @@ def skills_matched(g,w):
     extra = g - w
     return {"found" : len(found), "missed" : len(missed), "extra" : len(extra)} 
 
+def email_match(g,w):
+    if g is None and w is None:
+        return True
+    if g is None or w is None:
+        return False
+    return g.lower() == w.lower()
+
 
 def compare(g, w):
     result = {}
     result["name"] = g["name"] == w["name"]
-    result["email"] = g["email"] == w["email"]
+    result["email"] = email_match(g["email"], w["email"])
     result["years_experience"] = years_match(g["years_experience"], w["years_experience"])
     result["skills"] = skills_matched(g["skills"], w["skills"])
     return result

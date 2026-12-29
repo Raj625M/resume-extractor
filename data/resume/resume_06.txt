@@ -16,7 +16,8 @@ experiments to MLflow.
 Data Analyst, Harbour Foods
 May 2019 - July 2021
 I prepared weekly reports in Excel and later rebuilt them in Tableau. I also
-sat next to the Java team, though I never worked in Java myself.
+sat next to the 
+ team, though I never worked in Java myself.
 
 EDUCATION
 B.Sc. Statistics, 2019

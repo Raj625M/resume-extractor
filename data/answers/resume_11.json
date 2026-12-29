@@ -1,0 +1,6 @@
+{
+  "name": "Ananya Iyer",
+  "email": "ananya.iyer@example.com",
+  "years_experience": 3.2,
+  "skills": ["Python", "Pandas", "NumPy", "Scikit-learn", "SQL", "Matplotlib"]
+}

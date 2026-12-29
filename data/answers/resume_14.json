@@ -1,0 +1,6 @@
+{
+  "name": "S. K. Venkatesh",
+  "email": "sk.venkatesh@example.org",
+  "years_experience": 9.4,
+  "skills": ["Python", "PyTorch", "Hugging Face Transformers", "spaCy", "LaTeX"]
+}

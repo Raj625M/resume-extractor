@@ -1,0 +1,6 @@
+{
+  "name": "Daniel D'Souza",
+  "email": "daniel.dsouza@example.com",
+  "years_experience": 6.5,
+  "skills": ["Python", "XGBoost", "FastAPI", "PostgreSQL", "SQL", "Docker", "MLflow", "Excel", "Tableau"]
+}

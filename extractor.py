@@ -81,4 +81,4 @@ def extract_years(text):
 if __name__ == "__main__" :
     with open("data/resume/resume_03.txt") as f:
         text = f.read()
-print(extract_years(text))
+    print(extract_years(text))

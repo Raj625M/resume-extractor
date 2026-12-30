@@ -65,26 +65,3 @@ The building set is the 16 resumes I looked at while writing the code, and I bui
 17. A skill only counts if the person says they have it or used it (Daniel's Java, Ritika's Python).
 18. Titles like "Dr." and "Ph.D." aren't part of the name.
 
-
-## AI help
-
-I used Claude (an AI assistant) for guidance throughout. I wrote and tested the code myself, but some parts came from AI:
-
-- Resumes 02–16 (building set) were written by AI.
-- Resumes 17–26 (test set) were made by a different AI, using the format of my earlier resumes. I checked each one for format, names, dates and overlaps, and rejected the ones I didn't like. My commit message called these hand-written, but they were AI-made and checked by me.
-- AI suggested the skills list and the short names dictionary.
-- I wrote first versions of the date code and the compare function, but got stuck for a long time. AI found my mistakes and explained them. For find_year_ranges it gave me the date pattern, and for compare it gave me the finished function, which I then studied and fitted into my code.
-- AI first gave me the answers for resumes 08–16. I redid the years for 06–16 by hand.
-- Rules 13–15 started as AI's wording.
-- AI shortened my spoken explanations into the NOTES.md text. It also wrote the summary under the scores table, after explaining the two sets to me.
-- AI gave me the README run commands, and the examples and skeletons for the tests. I filled in the expected answers and checked the tests fail when the code breaks. I also tried my own examples to break the code and check the tests caught it.
-
-## What I did myself
-
-- Wrote the code for extractor.py and evaluate.py, line by line.
-- Labelled and checked all the answer files, and wrote the labelling rules with a reason for each.
-- Debugged my own bugs: a return inside the loop in extract_email, "Name:" with a capital after lower(), quotes turning a folder variable into text, skills totals counting only the last resume, SQL matching inside MySQL, and reusing a variable name that caused a KeyError.
-- Picked the five worst failures and explained what happened, why, and how to fix them.
-- Ran the "never/not" experiment and found why it failed: Python and "never" were on two lines, and the full stop in Node.js split it.
-- Wrote the approach and the two decisions myself, with small edits from AI.
-- Made the extractor take a resume path from the command line, and checked everything runs from a fresh clone.

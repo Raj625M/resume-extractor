@@ -1,5 +1,25 @@
 # Notes
 
+## Approach and Two Decisions
+
+
+### 1. Rules Instead of an AI Model
+I Chose to go ahead with rules because, 
+it's just simple and not complicated compared to an AI model. Rules shows what does my Code can and cannot do in simpler terms, its just simple regex code to find patterns so it's easy to edit or spot on errors and deal with things one at a time, and using separate functions makes it easier for me to understand which part of the code is failing and why. 
+
+But it Costs Context.
+Many AI Models would spot the context quickly, but my code misses that, it works for most of the cases but, sometimes due to the lack of the context it misses.
+If this is a real case scenario then a real person with real skills may lose or have a disadvantage. Also the skills are matched from a separate set, so it can't find a skill that it doesn't know, so this is the main reason for the recall's 0.51
+
+### 2. Searching the whole resume for skills
+
+I chose to search the whole resume for skills, instead of only reading the Skills section.
+In some resumes, people have skills outside the Skills section. For example, Neha (03) wrote "Built REST APIs" in her job, but she didn't put it in her Skills section. Daniel (06) and Ritika (19) don't have a Skills section at all, so if the tool only read that section, it would find 0 skills for them.
+
+But the problem with that is context. Ritika said she could read Python but never wrote it, and my tool still added Python to her skills, because my tool scans the whole resume for words not context.
+I still think it was worth it because missing someone's real skills is worse than adding one wrong skill for a person. I wanted the tool to be fair.
+
+
 ## Five worst failures
 
 | Resume | Field  | Tool said               | Correct              |

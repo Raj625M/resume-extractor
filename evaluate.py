@@ -2,11 +2,9 @@ import json
 from pathlib import Path
 from extractor import extract
 
-Answers_dir = Path("data/answers")
-
-def load_ans():
+def load_ans(folder):
     person = {}
-    for p in Answers_dir.glob("*.json"):
+    for p in sorted(Path(folder).glob("*.json")):
         with open(p) as f:
             data = json.load(f)
         person[p.stem] = data
@@ -43,12 +41,13 @@ def compare(g, w):
     result["skills"] = skills_matched(g["skills"], w["skills"])
     return result
 
-if __name__ == "__main__":
-    ans = load_ans()
+def score_set(title, answer_folder, resume_folder):
+    print(title)
+    ans = load_ans(answer_folder)
     total = {"name" : 0, "email" : 0, "years_experience" : 0}
     skill_total = {"found" : 0, "missed" : 0, "extra" : 0}
     for file_name, answer in ans.items():
-        with open(f"data/resume/{file_name}.txt") as f:
+        with open(f"{resume_folder}/{file_name}.txt") as f:
             resume = f.read()
         got = extract(resume)
         result = compare(got, answer)
@@ -64,3 +63,7 @@ if __name__ == "__main__":
     precision = found / (found + skill_total["extra"])
     print("skills recall", round(recall,2))
     print("skills precision", round(precision,2))
+
+if __name__ == "__main__":
+    score_set("Building set", "data/answers", "data/resume")
+    score_set("Test set", "data/test_answers", "data/test_resume")

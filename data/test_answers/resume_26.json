@@ -2,5 +2,5 @@
   "name": "Ishita Sengupta",
   "email": null,
   "years_experience": 6.0,
-  "skills": ["JavaScript", "TypeScript", "React", "Next.js", "Node.js","Mongo","Postgres","GCP","CI/CD"]
+  "skills": ["JavaScript", "TypeScript", "React", "Next.js", "Node.js","MongoDB","PostgresSQL","GCP","CI/CD"]
 }

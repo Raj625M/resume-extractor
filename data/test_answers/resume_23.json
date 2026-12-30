@@ -1,5 +1,5 @@
 {
-  "name": "Gurpreet singh",
+  "name": "gurpreet singh",
   "email": "gurpreet.singh@example.com",
   "years_experience": 6.4,
   "skills": ["django", "fastapi", "docker", "celery", "python","postgresql","git","redis"]

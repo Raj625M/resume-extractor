@@ -1,5 +1,37 @@
-# resume-extractor
-Extracts name, email, experience and skills from plain-text resumes, with an evaluation.
+# Resume Extractor
+
+Reads a plain-text resume and returns JSON with name, email, years of experience and skills. It uses rules and regex, no libraries.
+
+## Setup
+
+Needs Python 3.12.
+
+```
+git clone https://github.com/Raj625M/resume-extractor.git
+cd resume-extractor
+pip install pytest
+```
+
+## Run
+
+Extract one resume:
+
+```
+python extractor.py data/resume/resume_01.txt
+```
+
+Reproduce the evaluation numbers:
+
+```
+python evaluate.py
+```
+
+Run the tests:
+
+```
+python -m pytest
+```
+
 # Labelling rules: 
 
 1. Internships will count as Experience because, Interns do real work at a real company and learn the job, so that time counts.
@@ -17,3 +49,5 @@ Extracts name, email, experience and skills from plain-text resumes, with an eva
 13. Years count as correct if the tool is within 0.5 years of the answer. A one-month slip, like counting 41 months instead of 42, shouldn't mark the whole field wrong.
 14. If both the tool and the answer say null for years, that's correct, because the tool rightly said it couldn't tell. If only one says null, it's wrong.
 15. Skills are scored as found, missed and extra, because finding 4 of 5 skills is mostly right, not fully wrong. Capitals are ignored.
+16. emials are compared ignoring capitals, bacause they dont care about the case.
+

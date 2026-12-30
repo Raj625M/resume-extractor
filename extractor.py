@@ -1,5 +1,6 @@
 import re
 import json
+import sys
 
 def extract_email(text):
     emails = re.findall(r"[\w.+-]+@[\w-]+\.[\w.]+", text)
@@ -86,6 +87,7 @@ def extract(text):
     }
 
 if __name__ == "__main__" :
-    with open("data/resume/resume_03.txt") as f:
+    path = sys.argv[1]
+    with open(path, encoding = "utf-8") as f:
         text = f.read()
     print(json.dumps(extract(text), indent=2))

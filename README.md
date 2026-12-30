@@ -49,5 +49,6 @@ python -m pytest
 13. Years count as correct if the tool is within 0.5 years of the answer. A one-month slip, like counting 41 months instead of 42, shouldn't mark the whole field wrong.
 14. If both the tool and the answer say null for years, that's correct, because the tool rightly said it couldn't tell. If only one says null, it's wrong.
 15. Skills are scored as found, missed and extra, because finding 4 of 5 skills is mostly right, not fully wrong. Capitals are ignored.
-16. emials are compared ignoring capitals, bacause they dont care about the case.
-
+16. Emails are compared ignoring capitals, because they dont care about the case.
+17. A skill only counts if the person says they have it or used it (Daniel's Java, Ritika's Python).
+18. Titles like "Dr." and "Ph.D." aren't part of the name.

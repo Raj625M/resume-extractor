@@ -22,6 +22,16 @@ def extract_name(text):
             return line
     return None
 
+def remove_negative_sentences(text):
+    sentences = re.split(r"[.\n]", text)
+    kept = []
+    for sentence in sentences:
+        lower = sentence.lower()
+        if "never" in lower.split() or "not" in lower.split():
+            continue
+        kept.append(sentence)
+    return " ".join(kept)
+
 Short_names = {
     "JS": "JavaScript","TS": "TypeScript","ReactJS": "React","NodeJS": "Node.js","Postgres": "PostgreSQL","K8s": "Kubernetes","sklearn": "Scikit-learn"}
 
@@ -38,6 +48,7 @@ Set_skills = [ "Python", "SQL", "Pandas", "Excel", "Tableau",
     "PyTorch", "Hugging Face Transformers", "spaCy", "LaTeX",
     "Spark", "dbt", "Financial Modelling", "VBA", "Tally", "R", "Go", "C++", "C#"]
 def extract_skills(text):
+    text = remove_negative_sentences(text)
     skills_found = []
     for skills in Set_skills:
         skills_pattern = r"s?(?<!\w)" + re.escape(skills) + r"s?(?!\w)"

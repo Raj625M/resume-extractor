@@ -81,25 +81,32 @@ I still think it was worth it because missing someone's real skills is worse tha
 
 **Why I didn't keep it:** It fixed one case, broke one and changed nothing on the test set. It's saved on the try-negation branch.
 
+## One thing that is unfinished
+
+My tool can't find a skill that isn't on my list. That's why skills recall is only 0.51 on the test set.
+
+## With another day
+
+I would fix the dates first. I'd add a pattern for years only, and skip the dates under Education, because 4 of the 10 test resumes got the wrong years.
+
+This took me longer than 3 hours, because I was learning as I went.
+
 ## AI help
 
-I used Claude (an AI assistant) as a guide through the whole task. I wrote and tested the code myself, but some parts came from AI:
+I used Claude (an AI assistant) as a guide through the whole task.
 
-- I wrote resume 01 myself, using a format and skills AI suggested. Resumes 02–16 (building set) were written by AI.
-- Resumes 17–26 (test set) were made by a different AI, using the format of my earlier resumes. I checked each one for format, names, dates and overlaps, and rejected the ones I didn't like. My commit message called these hand-written, but they were AI-made and checked by me.
+- Resumes 01-16 were written by AI. Resumes 17-26 were made by a different AI from the same format, and I checked them. My commit message called them hand-written, which is wrong.
 - AI suggested the skills list and the short names dictionary.
-- I wrote first versions of the date code and the compare function, but got stuck for a long time. AI found my mistakes and explained them. For find_year_ranges it gave me the date pattern, and for compare it gave me the finished function, which I then studied and fitted into my code. AI also gave me the command-line part at the bottom of extractor.py.
-- AI first gave me the answers for resumes 08–16. I redid the years for 06–16 by hand.
-- Rules 13–15 started as AI's wording.
-- AI shortened my spoken explanations into the NOTES.md text. It also wrote the summary under the scores table, after explaining the two sets to me.
-- AI gave me the README run commands, and the examples and skeletons for the tests. I filled in the expected answers and checked the tests fail when the code breaks. I also tried my own examples to break the code and check the tests caught it.
+- AI gave me finished code for compare, find_year_ranges, the totals in evaluate.py and the command-line part of extractor.py. For most other functions it gave me an example or a skeleton, and I wrote my own version.
+- AI pointed out some of my bugs, and I fixed them.
+- AI first gave me the answers for resumes 08-16. I redid the years for 06-16 by hand.
+- AI suggested the five failures, the README commands and some of the rules. It also shortened my explanations for these notes.
 
 ## What I did myself
 
-- Wrote extractor.py and evaluate.py line by line. For most functions, AI gave me hints or an example function doing something similar, and I wrote my own version.
-- Labelled and checked all the answer files, and wrote the labelling rules with a reason for each.
-- Tested each function on its own and fixed most bugs myself. AI helped me find a few, mostly in the helper functions. My bugs included a return inside the loop in extract_email, "Name:" with a capital after lower(), quotes turning a folder variable into text, skills totals counting only the last resume, SQL matching inside MySQL, and reusing a variable name that caused a KeyError.
-- Spotted the five worst failures while testing, and explained what happened, why, and how to fix them.
-- Ran the "never/not" experiment and found why it failed: Python and "never" were on two lines, and the full stop in Node.js split it.
-- Wrote the approach and the two decisions myself, with small edits from AI.
-- Checked everything runs from a fresh clone.
+- Wrote the answers for the test set, then corrected the mistakes AI found.
+- Noticed that Daniel's "never worked in Java" would fool my tool, before I had any scores.
+- Explained why each failure happened.
+- Ran the "never/not" experiment and found why it missed Ritika: "Python" and "never" were on different lines.
+- Wrote the approach and the two decisions, with small edits from AI.
+- Broke the code on purpose to check that the tests catch it.
